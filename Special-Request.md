@@ -1,11 +1,15 @@
 # _**Special Request**_
 
-Discord Special Request Command is `!svrequest`
+### **Discord Special Request Command:** 
+```!svrequest```
 
-Twitch Special Request Command is the same as normal trade command `!trade`
+### **Twitch Special Request Command:**
+```!trade``` <- Same as a normal trade command
 
-**Example for Discord:** 
+## _**Examples:**_
+
+### **Discord Example:** 
 ```!svrequest FreDitto``` <- This would give you a 6IV French breeding Ditto
 
-**Example for Twitch:** 
+### **Twitch Example:** 
 ```!trade FreDitto``` <- This would give you a 6IV French breeding Ditto
