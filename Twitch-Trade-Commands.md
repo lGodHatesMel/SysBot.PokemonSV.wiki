@@ -1,4 +1,4 @@
-# _**TWITCH COMMANDS**_
+_**TWITCH COMMANDS**_
 
 
 ## **Trade Command**
