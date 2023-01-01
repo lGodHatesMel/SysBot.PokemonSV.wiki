@@ -1,0 +1,68 @@
+File Name  --- What the Pokemon is
+
+### **Dittos:**
+```
+FreDitto --- 6IV Shiny French Breeding Ditto
+EngDitto --- 6IV Shiny English Breeding Ditto
+ItaDitto --- 6IV Shiny Italian Breeding Ditto
+GerDitto --- 6IV Shiny German Breeding Ditto
+EspDitto --- 6IV Shiny Spanish Breeding Ditto
+```
+
+### **Eggs:**
+```
+SprigEgg --- Shiny Sprigatito Egg
+FuecocoEgg --- Shiny Fuecoco Egg
+QuaxlyEgg --- Shiny Quaxly Egg
+CharmanEgg --- Shiny Charmander Egg
+ScorbunnyEgg --- Shiny Scorbunny Egg
+RaltsEgg --- Shiny Ralts Egg
+AxewEgg --- Shiny Axew Egg
+TinkatinkEgg --- Shiny Tinkatink Egg
+TandEgg --- Shiny Tandemaus Egg
+PawmiEgg --- Shiny Pawmi Egg
+RioluEgg --- Shiny Riolu Egg
+ZoruaEgg --- Shiny Zorua Egg
+MankeyEgg --- Shiny Mankey Egg
+ApplinEgg --- Shiny Applin Egg
+BounsEgg --- Shiny Bounsweet Egg
+CetoddleEgg --- Shiny Cetoddle Egg
+DeinoEgg --- Shiny Deino Egg
+DrifloonEgg --- Shiny Drifloon Egg
+FlittleEgg --- Shiny Flittle Egg
+CapsakidEgg --- Shiny Capsakid Egg
+CharcadetEgg --- Shiny Charcadet Egg
+CyclizarEgg --- Shiny Cyclizar Egg
+DreepyEgg --- Shiny Dreepy Egg
+FinizenEgg --- Shiny Finizen Egg
+FrigibaxEgg --- Shiny Frigibax egg
+LechonkEgg --- Shiny Lechonkegg
+MaschiffEgg --- Shiny Maschiff egg
+nWooperEgg --- (Normal) Shiny Wooper Egg
+pWooperEgg --- (Paldea) Shiny Wooper Egg
+nMeowthEgg --- (Normal) Shiny Meowth Egg
+gMeowthEgg --- (Galar) Shiny Meowth Egg
+RockruffEgg --- Shiny Rockruff Egg
+SnomEgg --- Shiny Snom Egg
+TadbulbEgg --- Shiny Tadbulb Egg
+SandygastEgg --- Shiny Sandygast Egg
+SmolivEgg --- Shiny Smoliv Egg
+```
+
+### **7* Raid Event Pokemon:**
+```
+RaidChar --- Charizard (Non-Shiny)
+RaidCinder --- Cinderace (Non-Shiny)
+```
+
+### **Random Pokemon:**
+```
+AntSinistea --- Shiny Antique Sinistea
+IndeedeeF --- Shiny Female indeedee
+IndeedeeM --- Shiny Male Indeedee
+```
+
+### **Pokemon For Raid Battles:**
+```
+SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
+```
