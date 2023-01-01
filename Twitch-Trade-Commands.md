@@ -3,14 +3,13 @@ TWITCH COMMANDS
 ## **Trade Command**
 `!trade`
 
+###**How To Make Trade Request:**
 
-## **How To Make Trade Request:**
-
-### **Very simple:**
+**Very simple:**
 
 `!trade Scorbunny`
 
-### **Simple:**
+**Simple:**
 
 ```
 !trade Scorbunny @ Life Orb
@@ -25,7 +24,7 @@ Jolly Nature
 - High Jump Kick
 ```
 
-### **Advanced:**
+**Advanced:**
 ```
 !trade Scorbunny (F) @ Life Orb
 Ability: Libero
