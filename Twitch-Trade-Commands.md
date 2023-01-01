@@ -1,6 +1,3 @@
-_**TWITCH COMMANDS**_
-
-
 ## **Trade Command**
 `!trade`
 
