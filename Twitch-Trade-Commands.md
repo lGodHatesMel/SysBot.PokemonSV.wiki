@@ -34,7 +34,7 @@ Level: 5
 Shiny: Square
 Ball: Poke Ball
 Language: Japanese
-OT: Jotaro
+OT: JackDaniels
 OTGender: Male
 TID: 444444
 SID: 1111
@@ -49,5 +49,8 @@ IVs: 30 SpD / 0 SpA
 
 
 _**## Check Your Queue Spot:**_
-
 `!ts` , `!queue`
+
+
+_**## Cancel Your Trade:**_
+`!tc` , `!qc`
