@@ -57,7 +57,7 @@ RaidCinder --- Cinderace (Non-Shiny)
 
 ### **Random Pokemon:**
 ```
-AntSinistea --- Shiny Antique Sinistea
+AntiSinistea --- Shiny Antique Sinistea
 IndeedeeF --- Shiny Female indeedee
 IndeedeeM --- Shiny Male Indeedee
 ```
