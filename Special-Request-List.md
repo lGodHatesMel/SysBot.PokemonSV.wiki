@@ -47,6 +47,9 @@ SnomEgg --- Shiny Snom Egg
 TadbulbEgg --- Shiny Tadbulb Egg
 SandygastEgg --- Shiny Sandygast Egg
 SmolivEgg --- Shiny Smoliv Egg
+
+_**EEVEE EGGS**_
+To Be Added Later 
 ```
 
 ### **7* Raid Event Pokemon:**
