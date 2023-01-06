@@ -7,13 +7,18 @@ EngDitto --- 6IV Shiny English Breeding Ditto
 ItaDitto --- 6IV Shiny Italian Breeding Ditto
 GerDitto --- 6IV Shiny German Breeding Ditto
 EspDitto --- 6IV Shiny Spanish Breeding Ditto
+JapDitto --- 6IV Shiny Japanese Breeding Ditto
 ```
 
 ### **Eggs:**
 ```
-SprigEgg --- Shiny Sprigatito Egg
-FuecocoEgg --- Shiny Fuecoco Egg
-QuaxlyEgg --- Shiny Quaxly Egg
+SprigEggM --- Shiny Male Sprigatito Egg
+SprigEggF --- Shiny Female Sprigatito Egg
+FuecocoEggM --- Shiny Male Fuecoco Egg
+FuecocoEggF --- Shiny Female Fuecoco Egg
+QuaxlyEggM --- Shiny Male Quaxly Egg
+QuaxlyEggF --- Shiny Female Quaxly Egg
+
 CharmanEgg --- Shiny Charmander Egg
 ScorbunnyEgg --- Shiny Scorbunny Egg
 RaltsEgg --- Shiny Ralts Egg
