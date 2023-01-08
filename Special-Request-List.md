@@ -10,7 +10,7 @@ EspDitto --- 6IV Shiny Spanish Breeding Ditto
 JapDitto --- 6IV Shiny Japanese Breeding Ditto
 ```
 
-### ** Newly Added Eggs:**
+### **Newly Added Eggs:**
 ```
 SmolivEgg --- Shiny Smoliv Egg
 LudiscEgg --- Shiny Luvdisc Egg
