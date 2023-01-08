@@ -10,6 +10,31 @@ EspDitto --- 6IV Shiny Spanish Breeding Ditto
 JapDitto --- 6IV Shiny Japanese Breeding Ditto
 ```
 
+### ** Newly Added Eggs:**
+```
+SmolivEgg --- Shiny Smoliv Egg
+LudiscEgg --- Shiny Luvdisc Egg
+LarvestaEgg --- Shiny Larvesta Egg
+RotomEgg --- Shiny Rotom Egg
+ShinxEgg --- Shiny Shinx Egg
+MareepEgg --- Shiny Mareep Egg
+HappinyEgg --- Shiny Happeny Egg
+PetililEgg --- Shiny Petilil Egg
+PichuEgg --- Shiny Pichu Egg
+pTaurosEgg --- Shiny Paldea Tauros Egg
+pfTaurosEgg --- Shiny Paldea Fire Tauros Egg
+pwTaurosEgg --- Shiny Paldea Water Tauros Egg
+TynamoEgg --- Shiny Tynamo Egg
+CombeeEggM --- Shiny Male Combee Egg
+CombeeEggF --- Shiny Female Combee Egg
+ScytherEgg --- Shiny Scyther Egg
+SandileEgg --- Shiny Sandile Egg
+ShroomishEgg --- Shiny Sahroomish Egg
+SlowpokeEgg --- Shiny Slowpoke Egg
+MagikarpEgg --- Shiny Magikarp Egg
+BruxishEgg --- Shiny Bruxish Egg
+```
+
 ### **Eggs:**
 ```
 SprigEggM --- Shiny Male Sprigatito Egg
@@ -51,11 +76,6 @@ RockruffEgg --- Shiny Rockruff Egg
 SnomEgg --- Shiny Snom Egg
 TadbulbEgg --- Shiny Tadbulb Egg
 SandygastEgg --- Shiny Sandygast Egg
-SmolivEgg --- Shiny Smoliv Egg
-LudiscEgg --- Shiny Luvdisc Egg
-LarvestaEgg --- Shiny Larvesta Egg
-RotomEgg --- Shiny Rotom Egg
-
 
 
 _**EEVEE EGGS**_
