@@ -1,4 +1,22 @@
-File Name  --- What the Pokemon is
+File Name  --- What the Pokémon is
+
+### **Newly Added Pokémon:**
+```
+BarboachEgg --- Shiny Barboach Egg
+HatennaEgg --- Shiny Hatenna Egg
+FinneonEgg --- Shiny Finneon Egg
+AlomomEgg --- SHiny Alomomola Egg
+HeracrossEgg --- Shiny Heracross Egg
+CharmanEggM --- Shiny Male Charmander Egg
+CharmanEggF --- Shiny Female Charmander Egg
+ScorbunnyEggM --- Shiny Male Scorbunny Egg
+ScorbunnyEggF --- Shiny Female Scorbunny Egg
+CharcadetEggM --- Shiny Male Charcadet Egg
+CharcadetEggF --- Shiny Female Charcadet Egg
+FreDittoNoAS --- 0 Atk & 0 Speed Shiny French Breeding Ditto
+EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
+JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
+```
 
 ### **Dittos:**
 ```
@@ -10,8 +28,44 @@ EspDitto --- 6IV Shiny Spanish Breeding Ditto
 JapDitto --- 6IV Shiny Japanese Breeding Ditto
 ```
 
-### **Newly Added Eggs:**
+### **Eggs:**
 ```
+SprigEggM --- Shiny Male Sprigatito Egg
+SprigEggF --- Shiny Female Sprigatito Egg
+FuecocoEggM --- Shiny Male Fuecoco Egg
+FuecocoEggF --- Shiny Female Fuecoco Egg
+QuaxlyEggM --- Shiny Male Quaxly Egg
+QuaxlyEggF --- Shiny Female Quaxly Egg
+
+RaltsEgg --- Shiny Ralts Egg
+AxewEgg --- Shiny Axew Egg
+TinkatinkEgg --- Shiny Tinkatink Egg
+TandEgg --- Shiny Tandemaus Egg
+PawmiEgg --- Shiny Pawmi Egg
+RioluEgg --- Shiny Riolu Egg
+ZoruaEgg --- Shiny Zorua Egg
+MankeyEgg --- Shiny Mankey Egg
+ApplinEgg --- Shiny Applin Egg
+BounsEgg --- Shiny Bounsweet Egg
+CetoddleEgg --- Shiny Cetoddle Egg
+DeinoEgg --- Shiny Deino Egg
+DrifloonEgg --- Shiny Drifloon Egg
+FlittleEgg --- Shiny Flittle Egg
+CapsakidEgg --- Shiny Capsakid Egg
+CyclizarEgg --- Shiny Cyclizar Egg
+DreepyEgg --- Shiny Dreepy Egg
+FinizenEgg --- Shiny Finizen Egg
+FrigibaxEgg --- Shiny Frigibax egg
+LechonkEgg --- Shiny Lechonkegg
+MaschiffEgg --- Shiny Maschiff egg
+nWooperEgg --- (Normal) Shiny Wooper Egg
+pWooperEgg --- (Paldea) Shiny Wooper Egg
+nMeowthEgg --- (Normal) Shiny Meowth Egg
+gMeowthEgg --- (Galar) Shiny Meowth Egg
+RockruffEgg --- Shiny Rockruff Egg
+SnomEgg --- Shiny Snom Egg
+TadbulbEgg --- Shiny Tadbulb Egg
+SandygastEgg --- Shiny Sandygast Egg
 SmolivEgg --- Shiny Smoliv Egg
 LudiscEgg --- Shiny Luvdisc Egg
 LarvestaEgg --- Shiny Larvesta Egg
@@ -33,49 +87,6 @@ ShroomishEgg --- Shiny Sahroomish Egg
 SlowpokeEgg --- Shiny Slowpoke Egg
 MagikarpEgg --- Shiny Magikarp Egg
 BruxishEgg --- Shiny Bruxish Egg
-```
-
-### **Eggs:**
-```
-SprigEggM --- Shiny Male Sprigatito Egg
-SprigEggF --- Shiny Female Sprigatito Egg
-FuecocoEggM --- Shiny Male Fuecoco Egg
-FuecocoEggF --- Shiny Female Fuecoco Egg
-QuaxlyEggM --- Shiny Male Quaxly Egg
-QuaxlyEggF --- Shiny Female Quaxly Egg
-
-CharmanEgg --- Shiny Charmander Egg
-ScorbunnyEgg --- Shiny Scorbunny Egg
-RaltsEgg --- Shiny Ralts Egg
-AxewEgg --- Shiny Axew Egg
-TinkatinkEgg --- Shiny Tinkatink Egg
-TandEgg --- Shiny Tandemaus Egg
-PawmiEgg --- Shiny Pawmi Egg
-RioluEgg --- Shiny Riolu Egg
-ZoruaEgg --- Shiny Zorua Egg
-MankeyEgg --- Shiny Mankey Egg
-ApplinEgg --- Shiny Applin Egg
-BounsEgg --- Shiny Bounsweet Egg
-CetoddleEgg --- Shiny Cetoddle Egg
-DeinoEgg --- Shiny Deino Egg
-DrifloonEgg --- Shiny Drifloon Egg
-FlittleEgg --- Shiny Flittle Egg
-CapsakidEgg --- Shiny Capsakid Egg
-CharcadetEgg --- Shiny Charcadet Egg
-CyclizarEgg --- Shiny Cyclizar Egg
-DreepyEgg --- Shiny Dreepy Egg
-FinizenEgg --- Shiny Finizen Egg
-FrigibaxEgg --- Shiny Frigibax egg
-LechonkEgg --- Shiny Lechonkegg
-MaschiffEgg --- Shiny Maschiff egg
-nWooperEgg --- (Normal) Shiny Wooper Egg
-pWooperEgg --- (Paldea) Shiny Wooper Egg
-nMeowthEgg --- (Normal) Shiny Meowth Egg
-gMeowthEgg --- (Galar) Shiny Meowth Egg
-RockruffEgg --- Shiny Rockruff Egg
-SnomEgg --- Shiny Snom Egg
-TadbulbEgg --- Shiny Tadbulb Egg
-SandygastEgg --- Shiny Sandygast Egg
 
 
 _**EEVEE EGGS**_
@@ -83,13 +94,13 @@ AdaEeveeEgg --- Shiny Adamant Eevee Egg
 TimEeveeEgg --- Shiny Timid Eevee Egg
 ```
 
-### **7* Raid Event Pokemon:**
+### **7* Raid Event Pokémon:**
 ```
 RaidChar --- Charizard (Non-Shiny)
 RaidCinder --- Cinderace (Non-Shiny)
 ```
 
-### **Random Pokemon:**
+### **Random Pokémon:**
 ```
 AntiSinistea --- Shiny Antique Sinistea
 IndeedeeF --- Shiny Female indeedee
