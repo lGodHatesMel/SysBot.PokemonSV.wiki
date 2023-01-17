@@ -67,7 +67,7 @@ SnomEgg --- Shiny Snom Egg
 TadbulbEgg --- Shiny Tadbulb Egg
 SandygastEgg --- Shiny Sandygast Egg
 SmolivEgg --- Shiny Smoliv Egg
-LudiscEgg --- Shiny Luvdisc Egg
+LuvdiscEgg --- Shiny Luvdisc Egg
 LarvestaEgg --- Shiny Larvesta Egg
 RotomEgg --- Shiny Rotom Egg
 ShinxEgg --- Shiny Shinx Egg
