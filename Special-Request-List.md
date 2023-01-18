@@ -94,7 +94,7 @@ AdaEeveeEgg --- Shiny Adamant Eevee Egg
 TimEeveeEgg --- Shiny Timid Eevee Egg
 ```
 
-### **7* Raid Event Pokémon:**
+### **7 Star Raid Event Pokémon:**
 ```
 RaidChar --- Charizard (Non-Shiny)
 RaidCinder --- Cinderace (Non-Shiny)
