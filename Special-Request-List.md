@@ -18,6 +18,15 @@ EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
 JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 ```
 
+### **Pokémon Events Distributions:**
+```
+bebered --- Pokémon Center Birthday Red Flabébé
+bebeoran --- Pokémon Center Birthday Orange Flabébé
+bebeylw --- Pokémon Center Birthday Yellow Flabébé
+bebeblue --- Pokémon Center Birthday Blue Flabébé
+bebewhit --- Pokémon Center Birthday White Flabébé
+```
+
 ### **Dittos:**
 ```
 FreDitto --- 6IV Shiny French Breeding Ditto
@@ -112,13 +121,4 @@ IndeedeeM --- Shiny Male Indeedee
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 ```
 
-## **TO BE ADDED LATER**
-### **Pokémon Events Distributions:**
-```
-pikafly --- Pre-Order Flying Tera Type Pikachu
-bebered --- Pokémon Center Birthday Red Flabébé
-bebeoran --- Pokémon Center Birthday Orange Flabébé
-bebeylw --- Pokémon Center Birthday Yellow Flabébé
-bebeblue --- Pokémon Center Birthday Blue Flabébé
-bebewhit --- Pokémon Center Birthday White Flabébé
-```
+## **TO BE ADDED LATER:**
