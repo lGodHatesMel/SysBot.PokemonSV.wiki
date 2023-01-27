@@ -2,20 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-BarboachEgg --- Shiny Barboach Egg
-HatennaEgg --- Shiny Hatenna Egg
-FinneonEgg --- Shiny Finneon Egg
-AlomomEgg --- SHiny Alomomola Egg
-HeracrossEgg --- Shiny Heracross Egg
-CharmanEggM --- Shiny Male Charmander Egg
-CharmanEggF --- Shiny Female Charmander Egg
-ScorbunnyEggM --- Shiny Male Scorbunny Egg
-ScorbunnyEggF --- Shiny Female Scorbunny Egg
-CharcadetEggM --- Shiny Male Charcadet Egg
-CharcadetEggF --- Shiny Female Charcadet Egg
-FreDittoNoAS --- 0 Atk & 0 Speed Shiny French Breeding Ditto
-EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
-JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
+FroakieEggF --- Shiny Female Froakie Egg
+FroakieEggM --- Shiny Male Froakie Egg
 ```
 
 ### **Pokémon Events Distributions:**
@@ -96,6 +84,20 @@ ShroomishEgg --- Shiny Sahroomish Egg
 SlowpokeEgg --- Shiny Slowpoke Egg
 MagikarpEgg --- Shiny Magikarp Egg
 BruxishEgg --- Shiny Bruxish Egg
+BarboachEgg --- Shiny Barboach Egg
+HatennaEgg --- Shiny Hatenna Egg
+FinneonEgg --- Shiny Finneon Egg
+AlomomEgg --- SHiny Alomomola Egg
+HeracrossEgg --- Shiny Heracross Egg
+CharmanEggM --- Shiny Male Charmander Egg
+CharmanEggF --- Shiny Female Charmander Egg
+ScorbunnyEggM --- Shiny Male Scorbunny Egg
+ScorbunnyEggF --- Shiny Female Scorbunny Egg
+CharcadetEggM --- Shiny Male Charcadet Egg
+CharcadetEggF --- Shiny Female Charcadet Egg
+FreDittoNoAS --- 0 Atk & 0 Speed Shiny French Breeding Ditto
+EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
+JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 
 _**EEVEE EGGS**_
