@@ -12,8 +12,8 @@ DratiniEggF --- Shiny Female Dratini Egg
 DratiniEggM --- Shiny Male Dratini Egg
 RockruffEggF --- Shiny Female Rockruff Egg
 RockruffEggM --- Shiny Male Rockruff Egg
-ToadscoolEggF --- Shiny Female Toadscool Egg
-ToadscoolEggM --- Shiny Male Toadscool Egg
+ToadsEggF --- Shiny Female Toadscool Egg
+ToadsEggM --- Shiny Male Toadscool Egg
 ToxelEggF --- Shiny Female Toxel Egg
 ToxelEggM --- Shiny Male Toxel Egg
 MareanieEggF --- Shiny Female Mareanie Egg
