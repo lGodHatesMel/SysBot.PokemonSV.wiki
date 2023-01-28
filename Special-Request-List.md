@@ -4,6 +4,8 @@ File Name  --- What the Pokémon is
 ```
 FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
+RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
+GrenSlowbro --- Shiny Slowbro for Greninja Raid
 ```
 
 ### **Pokémon Events Distributions:**
