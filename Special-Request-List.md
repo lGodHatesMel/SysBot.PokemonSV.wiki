@@ -6,6 +6,10 @@ FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
 RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
 GrenSlowbro --- Shiny Slowbro for Greninja Raid
+
+WattrelEggF --- Shiny Female Wattrel Egg
+
+WattrelEggF --- Shiny Female Wattrel Egg
 ```
 
 ### **Pokémon Events Distributions:**
