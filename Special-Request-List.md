@@ -109,6 +109,7 @@ TimEeveeEgg --- Shiny Timid Eevee Egg
 ```
 RaidChar --- Charizard (Non-Shiny)
 RaidCinder --- Cinderace (Non-Shiny)
+RaidGreninja --- Greninja (Non-Shiny)
 ```
 
 ### **Random Pokémon:**
