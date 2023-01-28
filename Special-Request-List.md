@@ -6,9 +6,18 @@ FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
 RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
 GrenSlowbro --- Shiny Slowbro for Greninja Raid
-
-WattrelEggF --- Shiny Female Wattrel Egg
-
+CubchooEggF --- Shiny Female Cubchoo Egg
+CubchooEggM --- Shiny Male Cubchoo Egg
+DratiniEggF --- Shiny Female Dratini Egg
+DratiniEggM --- Shiny Male Dratini Egg
+RockruffEggF --- Shiny Female Rockruff Egg
+RockruffEggM --- Shiny Male Rockruff Egg
+ToadscoolEggF --- Shiny Female Toadscool Egg
+ToadscoolEggM --- Shiny Male Toadscool Egg
+ToxelEggF --- Shiny Female Toxel Egg
+ToxelEggM --- Shiny Male Toxel Egg
+MareanieEggF --- Shiny Female Mareanie Egg
+MimikyuEggF --- Shiny Female Mimikyu Egg
 WattrelEggF --- Shiny Female Wattrel Egg
 ```
 
