@@ -2,7 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-GyaradosF23 --- Jump Festa 2023 (Japan)
+GyaradosJF23 --- Jump Festa 2023 (Japan)
 FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
 RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
@@ -23,7 +23,7 @@ WattrelEggF --- Shiny Female Wattrel Egg
 
 ### **Pokémon Events Distributions:**
 ```
-GyaradosF23 --- Jump Festa 2023 (Japan)
+GyaradosJF23 --- Jump Festa 2023 (Japan)
 bebered --- Pokémon Center Birthday Red Flabébé
 bebeoran --- Pokémon Center Birthday Orange Flabébé
 bebeylw --- Pokémon Center Birthday Yellow Flabébé
