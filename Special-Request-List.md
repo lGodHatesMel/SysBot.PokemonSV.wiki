@@ -2,10 +2,10 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+GyaradosF23 --- Jump Festa 2023 (Japan)
 FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
 RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
-GrenSlowbro --- Shiny Slowbro for Greninja Raid
 CubchooEggF --- Shiny Female Cubchoo Egg
 CubchooEggM --- Shiny Male Cubchoo Egg
 DratiniEggF --- Shiny Female Dratini Egg
@@ -23,6 +23,7 @@ WattrelEggF --- Shiny Female Wattrel Egg
 
 ### **Pokémon Events Distributions:**
 ```
+GyaradosF23 --- Jump Festa 2023 (Japan)
 bebered --- Pokémon Center Birthday Red Flabébé
 bebeoran --- Pokémon Center Birthday Orange Flabébé
 bebeylw --- Pokémon Center Birthday Yellow Flabébé
@@ -137,6 +138,8 @@ IndeedeeM --- Shiny Male Indeedee
 ### **Pokemon For Raid Battles:**
 ```
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
+GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
+
 ```
 
 ## **TO BE ADDED LATER:**
