@@ -7,7 +7,7 @@ PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
 KlawfEggF --- Shiny Male Klawf Egg
 NacliEggM --- Shiny Male Nacli Egg
 CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
-DroTatsEggF --- Shiny Female DroopyTatsaguri Egg
+DroTatsEggF --- Shiny Female Droopy Tatsaguri Egg
 StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
 HoundourEggM --- Shiny Male Houndour Egg
 GyaradosJF23 --- Jump Festa 2023 (Japan)
