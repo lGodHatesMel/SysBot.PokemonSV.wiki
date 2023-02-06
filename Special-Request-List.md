@@ -2,23 +2,19 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+SneasEggFDB --- SHiny Female Sneasel Egg (Dream Ball)
+PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
+KlawfEggF --- Shiny Male Klawf Egg
+NacliEggM --- Shiny Male Nacli Egg
+CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
+DroTatsEggF --- Shiny Female DroopyTatsaguri Egg
+StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
+HoundourEggM --- Shiny Male Houndour Egg
 GyaradosJF23 --- Jump Festa 2023 (Japan)
 FroakieEggF --- Shiny Female Froakie Egg
 FroakieEggM --- Shiny Male Froakie Egg
 RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
-CubchooEggF --- Shiny Female Cubchoo Egg
-CubchooEggM --- Shiny Male Cubchoo Egg
-DratiniEggF --- Shiny Female Dratini Egg
-DratiniEggM --- Shiny Male Dratini Egg
-RockruffEggF --- Shiny Female Rockruff Egg
-RockruffEggM --- Shiny Male Rockruff Egg
-ToadsEggF --- Shiny Female Toadscool Egg
-ToadsEggM --- Shiny Male Toadscool Egg
-ToxelEggF --- Shiny Female Toxel Egg
-ToxelEggM --- Shiny Male Toxel Egg
-MareanieEggF --- Shiny Female Mareanie Egg
-MimikyuEggF --- Shiny Female Mimikyu Egg
-WattrelEggF --- Shiny Female Wattrel Egg
+
 ```
 
 ### **Pokémon Events Distributions:**
@@ -49,7 +45,19 @@ FuecocoEggM --- Shiny Male Fuecoco Egg
 FuecocoEggF --- Shiny Female Fuecoco Egg
 QuaxlyEggM --- Shiny Male Quaxly Egg
 QuaxlyEggF --- Shiny Female Quaxly Egg
-
+MareanieEggF --- Shiny Female Mareanie Egg
+MimikyuEggF --- Shiny Female Mimikyu Egg
+WattrelEggF --- Shiny Female Wattrel Egg
+CubchooEggF --- Shiny Female Cubchoo Egg
+CubchooEggM --- Shiny Male Cubchoo Egg
+DratiniEggF --- Shiny Female Dratini Egg
+DratiniEggM --- Shiny Male Dratini Egg
+RockruffEggF --- Shiny Female Rockruff Egg
+RockruffEggM --- Shiny Male Rockruff Egg
+ToadsEggF --- Shiny Female Toadscool Egg
+ToadsEggM --- Shiny Male Toadscool Egg
+ToxelEggF --- Shiny Female Toxel Egg
+ToxelEggM --- Shiny Male Toxel Egg
 RaltsEgg --- Shiny Ralts Egg
 AxewEgg --- Shiny Axew Egg
 TinkatinkEgg --- Shiny Tinkatink Egg
