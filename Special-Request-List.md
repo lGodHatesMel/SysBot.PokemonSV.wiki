@@ -2,7 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-SneasEggFDB --- SHiny Female Sneasel Egg (Dream Ball)
+GibleEggF --- Shiny Female Gible Egg
+SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
 PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
 KlawfEggF --- Shiny Male Klawf Egg
 NacliEggM --- Shiny Male Nacli Egg
