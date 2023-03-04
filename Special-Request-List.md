@@ -2,19 +2,9 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-GibleEggF --- Shiny Female Gible Egg
-SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
-PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
-KlawfEggF --- Shiny Male Klawf Egg
-NacliEggM --- Shiny Male Nacli Egg
-CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
-DroTatsEggF --- Shiny Female Droopy Tatsaguri Egg
-StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
-HoundourEggM --- Shiny Male Houndour Egg
-GyaradosJF23 --- Jump Festa 2023 (Japan)
-FroakieEggF --- Shiny Female Froakie Egg
-FroakieEggM --- Shiny Male Froakie Egg
-RaidGreninja --- 7 Star Raid Event Greninja (Non-Shiny)
+HZoruaEggM --- Shiny Male Zorua Egg
+HZoruaEggF --- Shiny Female Zorua Egg
+RaidPika --- Pikachu Surf Raid Event
 
 ```
 
@@ -36,10 +26,15 @@ ItaDitto --- 6IV Shiny Italian Breeding Ditto
 GerDitto --- 6IV Shiny German Breeding Ditto
 EspDitto --- 6IV Shiny Spanish Breeding Ditto
 JapDitto --- 6IV Shiny Japanese Breeding Ditto
+FreDittoNoAS --- 0 Atk & 0 Speed Shiny French Breeding Ditto
+EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
+JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 ```
 
 ### **Eggs:**
 ```
+HZoruaEggM --- Shiny Male Zorua Egg
+HZoruaEggF --- Shiny Female Zorua Egg
 SprigEggM --- Shiny Male Sprigatito Egg
 SprigEggF --- Shiny Female Sprigatito Egg
 FuecocoEggM --- Shiny Male Fuecoco Egg
@@ -120,9 +115,17 @@ ScorbunnyEggM --- Shiny Male Scorbunny Egg
 ScorbunnyEggF --- Shiny Female Scorbunny Egg
 CharcadetEggM --- Shiny Male Charcadet Egg
 CharcadetEggF --- Shiny Female Charcadet Egg
-FreDittoNoAS --- 0 Atk & 0 Speed Shiny French Breeding Ditto
-EngDittoNoAS --- 0 Atk & 0 Speed Shiny English Breeding Ditto
-JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
+GibleEggF --- Shiny Female Gible Egg
+SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
+PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
+KlawfEggF --- Shiny Male Klawf Egg
+NacliEggM --- Shiny Male Nacli Egg
+CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
+DroTatsEggF --- Shiny Female Droopy Tatsaguri Egg
+StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
+HoundourEggM --- Shiny Male Houndour Egg
+FroakieEggF --- Shiny Female Froakie Egg
+FroakieEggM --- Shiny Male Froakie Egg
 
 
 _**EEVEE EGGS**_
@@ -135,6 +138,7 @@ TimEeveeEgg --- Shiny Timid Eevee Egg
 RaidChar --- Charizard (Non-Shiny)
 RaidCinder --- Cinderace (Non-Shiny)
 RaidGreninja --- Greninja (Non-Shiny)
+RaidPika --- Pikachu Surf Raid Event (Non-Shiny)
 ```
 
 ### **Random Pokémon:**
@@ -142,6 +146,7 @@ RaidGreninja --- Greninja (Non-Shiny)
 AntiSinistea --- Shiny Antique Sinistea
 IndeedeeF --- Shiny Female indeedee
 IndeedeeM --- Shiny Male Indeedee
+GyaradosJF23 --- Jump Festa 2023 (Japan)
 ```
 
 ### **Pokemon For Raid Battles:**
