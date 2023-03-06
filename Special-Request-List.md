@@ -10,6 +10,7 @@ RaidPika --- Pikachu Surf Raid Event
 
 ### **Pokémon Events Distributions:**
 ```
+1stChampSV --- 1st Champ Jiseok Garganacl
 GyaradosJF23 --- Jump Festa 2023 (Japan)
 bebered --- Pokémon Center Birthday Red Flabébé
 bebeoran --- Pokémon Center Birthday Orange Flabébé
