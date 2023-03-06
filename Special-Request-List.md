@@ -5,7 +5,7 @@ File Name  --- What the Pokémon is
 HZoruaEggM --- Shiny Male Zorua Egg
 HZoruaEggF --- Shiny Female Zorua Egg
 RaidPika --- Pikachu Surf Raid Event
-
+1stChampSV --- 1st Champ Jiseok Garganacl
 ```
 
 ### **Pokémon Events Distributions:**
