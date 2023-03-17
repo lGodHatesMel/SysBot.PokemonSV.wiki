@@ -2,6 +2,9 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+RowletEggM --- Shiny Male Rowlet Egg
+RowletEggF --- Shiny Female Rowlet Egg
+Decidueye-Raid-Miraidon --- Miraidon for Decidueye Raid
 HZoruaEggM --- Shiny Male Zorua Egg
 HZoruaEggF --- Shiny Female Zorua Egg
 RaidPika --- Pikachu Surf Raid Event
@@ -34,6 +37,8 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+RowletEggM --- Shiny Male Rowlet Egg
+RowletEggF --- Shiny Female Rowlet Egg
 HZoruaEggM --- Shiny Male Zorua Egg
 HZoruaEggF --- Shiny Female Zorua Egg
 SprigEggM --- Shiny Male Sprigatito Egg
@@ -154,6 +159,7 @@ GyaradosJF23 --- Jump Festa 2023 (Japan)
 ```
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
+Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 
 ```
 
