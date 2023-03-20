@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+RaidDecidueye -- Decidueye Raid Event (Shiny-Locked)
 RowletEggM --- Shiny Male Rowlet Egg
 RowletEggF --- Shiny Female Rowlet Egg
 Decidueye-Raid-Miraidon --- Miraidon for Decidueye Raid
@@ -141,10 +142,11 @@ TimEeveeEgg --- Shiny Timid Eevee Egg
 
 ### **7 Star Raid Event Pokémon:**
 ```
-RaidChar --- Charizard (Non-Shiny)
-RaidCinder --- Cinderace (Non-Shiny)
-RaidGreninja --- Greninja (Non-Shiny)
-RaidPika --- Pikachu Surf Raid Event (Non-Shiny)
+RaidChar --- Charizard (Shiny-Locked)
+RaidCinder --- Cinderace (Shiny-Locked)
+RaidGreninja --- Greninja (Shiny-Locked)
+RaidPika --- Pikachu Surf Raid Event (Shiny-Locked)
+RaidDecidueye -- Decidueye Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
@@ -152,7 +154,6 @@ RaidPika --- Pikachu Surf Raid Event (Non-Shiny)
 AntiSinistea --- Shiny Antique Sinistea
 IndeedeeF --- Shiny Female indeedee
 IndeedeeM --- Shiny Male Indeedee
-GyaradosJF23 --- Jump Festa 2023 (Japan)
 ```
 
 ### **Pokemon For Raid Battles:**
@@ -160,7 +161,6 @@ GyaradosJF23 --- Jump Festa 2023 (Japan)
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
 Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
-
 ```
 
 ## **TO BE ADDED LATER:**
