@@ -16,11 +16,6 @@ RaidPika --- Pikachu Surf Raid Event
 ```
 1stChampSV --- 1st Champ Jiseok Garganacl
 GyaradosJF23 --- Jump Festa 2023 (Japan)
-bebered --- Pokémon Center Birthday Red Flabébé
-bebeoran --- Pokémon Center Birthday Orange Flabébé
-bebeylw --- Pokémon Center Birthday Yellow Flabébé
-bebeblue --- Pokémon Center Birthday Blue Flabébé
-bebewhit --- Pokémon Center Birthday White Flabébé
 ```
 
 ### **Dittos:**
@@ -164,3 +159,12 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 ```
 
 ## **TO BE ADDED LATER:**
+
+## **CURRENTLY NOT WORKING: **
+```
+bebered --- Pokémon Center Birthday Red Flabébé
+bebeoran --- Pokémon Center Birthday Orange Flabébé
+bebeylw --- Pokémon Center Birthday Yellow Flabébé
+bebeblue --- Pokémon Center Birthday Blue Flabébé
+bebewhit --- Pokémon Center Birthday White Flabébé
+```
