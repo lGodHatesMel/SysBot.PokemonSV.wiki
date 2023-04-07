@@ -2,15 +2,17 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
 RaidSamurott --- Samurott Raid Event (Shiny-Locked)
 OshawottEggM --- Shiny Male OshawottEgg
 OshawottEggF --- Shiny Female OshawottEgg
 ```
 
-### **Pokémon Events Distributions:**
+### **Pokémon Events/Distributions:**
 ```
 1stChampSV --- 1st Champ Jiseok Garganacl
 GyaradosJF23 --- Jump Festa 2023 (Japan)
+Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
 ```
 
 ### **Dittos:**
