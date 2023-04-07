@@ -2,14 +2,9 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-RaidDecidueye -- Decidueye Raid Event (Shiny-Locked)
-RowletEggM --- Shiny Male Rowlet Egg
-RowletEggF --- Shiny Female Rowlet Egg
-Decidueye-Raid-Miraidon --- Miraidon for Decidueye Raid
-HZoruaEggM --- Shiny Male Zorua Egg
-HZoruaEggF --- Shiny Female Zorua Egg
-RaidPika --- Pikachu Surf Raid Event
-1stChampSV --- 1st Champ Jiseok Garganacl
+RaidSamurott --- Samurott Raid Event (Shiny-Locked)
+OshawottEggM --- Shiny Male OshawottEgg
+OshawottEggF --- Shiny Female OshawottEgg
 ```
 
 ### **Pokémon Events Distributions:**
@@ -142,6 +137,7 @@ RaidCinder --- Cinderace (Shiny-Locked)
 RaidGreninja --- Greninja (Shiny-Locked)
 RaidPika --- Pikachu Surf Raid Event (Shiny-Locked)
 RaidDecidueye -- Decidueye Raid Event (Shiny-Locked)
+RaidSamurott --- Samurott Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
