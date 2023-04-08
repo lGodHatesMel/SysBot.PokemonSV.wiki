@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
 Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
 Egg (Oshawott-M) --- Shiny Male Oshawott Egg
@@ -10,9 +11,15 @@ Egg (Oshawott-F) --- Shiny Female Oshawott Egg
 
 ### **Pokémon Events/Distributions:**
 ```
+Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 1stChampSV --- 1st Champ Jiseok Garganacl
 GyaradosJF23 --- Jump Festa 2023 (Japan)
 Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
+Gift (Flabebe-Red) --- Pokémon Center Birthday Red Flabébé (Cherish Ball)
+Gift (Flabebe-Orange) --- Pokémon Center Birthday Orange Flabébé (Cherish Ball)
+Gift (Flabebe-Yellow) --- Pokémon Center Birthday Yellow Flabébé (Cherish Ball)
+Gift (Flabebe-Blue) --- Pokémon Center Birthday Blue Flabébé (Cherish Ball)
+Gift (Flabebe-White) --- Pokémon Center Birthday White Flabébé (Cherish Ball)
 ```
 
 ### **Dittos:**
@@ -163,9 +170,4 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 
 ## **CURRENTLY NOT WORKING: **
 ```
-bebered --- Pokémon Center Birthday Red Flabébé
-bebeoran --- Pokémon Center Birthday Orange Flabébé
-bebeylw --- Pokémon Center Birthday Yellow Flabébé
-bebeblue --- Pokémon Center Birthday Blue Flabébé
-bebewhit --- Pokémon Center Birthday White Flabébé
 ```
