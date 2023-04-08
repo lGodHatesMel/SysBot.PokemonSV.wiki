@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
 Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
 Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
@@ -11,6 +12,7 @@ Egg (Oshawott-F) --- Shiny Female Oshawott Egg
 
 ### **Pokémon Events/Distributions:**
 ```
+Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
 Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 1stChampSV --- 1st Champ Jiseok Garganacl
 GyaradosJF23 --- Jump Festa 2023 (Japan)
