@@ -3,9 +3,9 @@ File Name  --- What the Pokémon is
 ### **Newly Added Pokémon:**
 ```
 Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
-RaidSamurott --- Samurott Raid Event (Shiny-Locked)
-OshawottEggM --- Shiny Male OshawottEgg
-OshawottEggF --- Shiny Female OshawottEgg
+Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
+Egg (Oshawott-M) --- Shiny Male Oshawott Egg
+Egg (Oshawott-F) --- Shiny Female Oshawott Egg
 ```
 
 ### **Pokémon Events/Distributions:**
@@ -30,14 +30,28 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
-RowletEggM --- Shiny Male Rowlet Egg
-RowletEggF --- Shiny Female Rowlet Egg
-HZoruaEggM --- Shiny Male Zorua Egg
-HZoruaEggF --- Shiny Female Zorua Egg
+Egg (Oshawott-M) --- Shiny Male Oshawott Egg
+Egg (Oshawott-F) --- Shiny Female Oshawott Egg
+Egg (Rowlet-M) --- Shiny Male Rowlet Egg
+Egg (Rowlet-F) --- Shiny Female Rowlet Egg
+Egg (Zorua-Hisui-M) --- Shiny Male Zorua Egg
+Egg (Zorua-Hisui-F) --- Shiny Female Zorua Egg
+Egg (Froakie-F) --- Shiny Female Froakie Egg
+Egg (Froakie-M) --- Shiny Male Froakie Egg
+Egg (Charmander-M) --- Shiny Male Charmander Egg
+Egg (Charmander-F) --- Shiny Female Charmander Egg
+Egg (Charcadet-M) --- Shiny Male Charcadet Egg
+Egg (Charcadet-F) --- Shiny Female Charcadet Egg
+Egg (Frigibax-M) --- Shiny Male Frigibax Egg
+Egg (Frigibax-F) --- Shiny Female Frigibax Egg
+Egg (Fuecoco-M) --- Shiny Male Fuecoco Egg
+Egg (Fuecoco-F) --- Shiny Female Fuecoco Egg
+Egg (Toxel-F) --- Shiny Female Toxel Egg
+Egg (Toxel-M) --- Shiny Male Toxel Egg
+Egg (Dratini-F) --- Shiny Female Dratini Egg
+Egg (Dratini-M) --- Shiny Male Dratini Egg
 SprigEggM --- Shiny Male Sprigatito Egg
 SprigEggF --- Shiny Female Sprigatito Egg
-FuecocoEggM --- Shiny Male Fuecoco Egg
-FuecocoEggF --- Shiny Female Fuecoco Egg
 QuaxlyEggM --- Shiny Male Quaxly Egg
 QuaxlyEggF --- Shiny Female Quaxly Egg
 MareanieEggF --- Shiny Female Mareanie Egg
@@ -45,14 +59,10 @@ MimikyuEggF --- Shiny Female Mimikyu Egg
 WattrelEggF --- Shiny Female Wattrel Egg
 CubchooEggF --- Shiny Female Cubchoo Egg
 CubchooEggM --- Shiny Male Cubchoo Egg
-DratiniEggF --- Shiny Female Dratini Egg
-DratiniEggM --- Shiny Male Dratini Egg
 RockruffEggF --- Shiny Female Rockruff Egg
 RockruffEggM --- Shiny Male Rockruff Egg
 ToedsEggF --- Shiny Female Toadscool Egg
 ToedsEggM --- Shiny Male Toadscool Egg
-ToxelEggF --- Shiny Female Toxel Egg
-ToxelEggM --- Shiny Male Toxel Egg
 RaltsEgg --- Shiny Ralts Egg
 AxewEgg --- Shiny Axew Egg
 TinkatinkEgg --- Shiny Tinkatink Egg
@@ -71,7 +81,6 @@ CapsakidEgg --- Shiny Capsakid Egg
 CyclizarEgg --- Shiny Cyclizar Egg
 DreepyEgg --- Shiny Dreepy Egg
 FinizenEgg --- Shiny Finizen Egg
-FrigibaxEgg --- Shiny Frigibax egg
 LechonkEgg --- Shiny Lechonkegg
 MaschiffEgg --- Shiny Maschiff egg
 nWooperEgg --- (Normal) Shiny Wooper Egg
@@ -108,12 +117,8 @@ HatennaEgg --- Shiny Hatenna Egg
 FinneonEgg --- Shiny Finneon Egg
 AlomomEgg --- SHiny Alomomola Egg
 HeracrossEgg --- Shiny Heracross Egg
-CharmanEggM --- Shiny Male Charmander Egg
-CharmanEggF --- Shiny Female Charmander Egg
 ScorbunnyEggM --- Shiny Male Scorbunny Egg
 ScorbunnyEggF --- Shiny Female Scorbunny Egg
-CharcadetEggM --- Shiny Male Charcadet Egg
-CharcadetEggF --- Shiny Female Charcadet Egg
 GibleEggF --- Shiny Female Gible Egg
 SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
 PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
@@ -123,8 +128,6 @@ CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
 DroTatsEggF --- Shiny Female Droopy Tatsaguri Egg
 StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
 HoundourEggM --- Shiny Male Houndour Egg
-FroakieEggF --- Shiny Female Froakie Egg
-FroakieEggM --- Shiny Male Froakie Egg
 
 
 _**EEVEE EGGS**_
@@ -134,12 +137,12 @@ TimEeveeEgg --- Shiny Timid Eevee Egg
 
 ### **7 Star Raid Event Pokémon:**
 ```
-RaidChar --- Charizard (Shiny-Locked)
-RaidCinder --- Cinderace (Shiny-Locked)
-RaidGreninja --- Greninja (Shiny-Locked)
-RaidPika --- Pikachu Surf Raid Event (Shiny-Locked)
-RaidDecidueye -- Decidueye Raid Event (Shiny-Locked)
-RaidSamurott --- Samurott Raid Event (Shiny-Locked)
+Raid-Charizard --- Charizard (Shiny-Locked)
+Raid-Cinderace --- Cinderace (Shiny-Locked)
+Raid-Greninja --- Greninja (Shiny-Locked)
+Raid-Pikachu --- Pikachu Surf Raid Event (Shiny-Locked)
+Raid-Decidueye -- Decidueye Raid Event (Shiny-Locked)
+Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
