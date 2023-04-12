@@ -169,6 +169,8 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 ```
 
 ## **TO BE ADDED LATER:**
+Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg (Will add April 13th)
+Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg (Will add April 13th)
 
 ## **CURRENTLY NOT WORKING: **
 ```
