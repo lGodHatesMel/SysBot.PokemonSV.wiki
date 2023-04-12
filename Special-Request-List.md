@@ -2,6 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
+Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
 Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
 Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
@@ -39,6 +41,8 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
+Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
 Egg (Oshawott-M) --- Shiny Male Oshawott Egg
 Egg (Oshawott-F) --- Shiny Female Oshawott Egg
 Egg (Rowlet-M) --- Shiny Male Rowlet Egg
@@ -169,8 +173,7 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 ```
 
 ## **TO BE ADDED LATER:**
-Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg (Will add April 13th)
-Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg (Will add April 13th)
+
 
 ## **CURRENTLY NOT WORKING: **
 ```
