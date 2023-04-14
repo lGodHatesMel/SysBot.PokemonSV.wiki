@@ -64,19 +64,36 @@ Egg (Toxel-F) --- Shiny Female Toxel Egg
 Egg (Toxel-M) --- Shiny Male Toxel Egg
 Egg (Dratini-F) --- Shiny Female Dratini Egg
 Egg (Dratini-M) --- Shiny Male Dratini Egg
-SprigEggM --- Shiny Male Sprigatito Egg
-SprigEggF --- Shiny Female Sprigatito Egg
-QuaxlyEggM --- Shiny Male Quaxly Egg
-QuaxlyEggF --- Shiny Female Quaxly Egg
-MareanieEggF --- Shiny Female Mareanie Egg
-MimikyuEggF --- Shiny Female Mimikyu Egg
-WattrelEggF --- Shiny Female Wattrel Egg
-CubchooEggF --- Shiny Female Cubchoo Egg
-CubchooEggM --- Shiny Male Cubchoo Egg
-RockruffEggF --- Shiny Female Rockruff Egg
-RockruffEggM --- Shiny Male Rockruff Egg
-ToedsEggF --- Shiny Female Toadscool Egg
-ToedsEggM --- Shiny Male Toadscool Egg
+Egg (Sprigatito-M) --- Shiny Male Sprigatito Egg
+Egg (Sprigatito-F) --- Shiny Female Sprigatito Egg
+Egg (Quaxly-M) --- Shiny Male Quaxly Egg 
+Egg (Quaxly-F) --- Shiny Female Quaxly Egg
+Egg (Mareanie-F) --- Shiny Female Mareanie Egg 
+Egg (Mimikyu-F) --- Shiny Female Mimikyu Egg 
+Egg (Wattrel-F) --- Shiny Female Wattrel Egg 
+Egg (Cubchoo-F) --- Shiny Female Cubchoo Egg 
+Egg (Cubchoo-M) --- Shiny Male Cubchoo Egg 
+Egg (Rockruff-F) --- Shiny Female Rockruff Egg 
+Egg (Rockruff-M) --- Shiny Male Rockruff Egg 
+Egg (Toedscool-F) --- Shiny Female Toadscool Egg 
+Egg (Toedscool-M) --- Shiny Male Toadscool Egg
+Egg (Scorbunny-M) --- Shiny Male Scorbunny Egg 
+Egg (Scorbunny-F) --- Shiny Female Scorbunny Egg
+Egg (Wooper-Normal) --- (Normal) Shiny Wooper Egg 
+Egg (Wooper-Paldea) --- (Paldea) Shiny Wooper Egg 
+Egg (Meowth-Normal) --- (Normal) Shiny Meowth Egg 
+Egg (Meowth-Galar) --- (Galar) Shiny Meowth Egg
+Egg (Tauros-Combat) --- Shiny Paldea Tauros Egg 
+Egg (Tauros-Blaze) --- Shiny Paldea Fire Tauros Egg 
+Egg (Tauros-Water) --- Shiny Paldea Water Tauros Egg
+Egg (Combee-M) --- Shiny Male Combee Egg 
+Egg (Combee-F) --- Shiny Female Combee Egg
+Egg (Tatsaguri-Curly-F) --- Shiny Female Curly Tatsaguri Egg 
+Egg (Tatsaguri-Droopy-F) --- Shiny Female Droopy Tatsaguri Egg 
+Egg (Tatsaguri-Stretchy-F) --- Shiny Female Stretchy Tatsaguri Egg
+Egg (Nacli-M) --- Shiny Male Nacli Egg
+Egg (Houndour-M) --- Shiny Male Houndour Egg
+Egg (Klawf-F)--- Shiny Male Klawf Egg
 RaltsEgg --- Shiny Ralts Egg
 AxewEgg --- Shiny Axew Egg
 TinkatinkEgg --- Shiny Tinkatink Egg
@@ -97,11 +114,6 @@ DreepyEgg --- Shiny Dreepy Egg
 FinizenEgg --- Shiny Finizen Egg
 LechonkEgg --- Shiny Lechonkegg
 MaschiffEgg --- Shiny Maschiff egg
-nWooperEgg --- (Normal) Shiny Wooper Egg
-pWooperEgg --- (Paldea) Shiny Wooper Egg
-nMeowthEgg --- (Normal) Shiny Meowth Egg
-gMeowthEgg --- (Galar) Shiny Meowth Egg
-RockruffEgg --- Shiny Rockruff Egg
 SnomEgg --- Shiny Snom Egg
 TadbulbEgg --- Shiny Tadbulb Egg
 SandygastEgg --- Shiny Sandygast Egg
@@ -114,12 +126,7 @@ MareepEgg --- Shiny Mareep Egg
 HappinyEgg --- Shiny Happeny Egg
 PetililEgg --- Shiny Petilil Egg
 PichuEgg --- Shiny Pichu Egg
-pTaurosEgg --- Shiny Paldea Tauros Egg
-pfTaurosEgg --- Shiny Paldea Fire Tauros Egg
-pwTaurosEgg --- Shiny Paldea Water Tauros Egg
 TynamoEgg --- Shiny Tynamo Egg
-CombeeEggM --- Shiny Male Combee Egg
-CombeeEggF --- Shiny Female Combee Egg
 ScytherEgg --- Shiny Scyther Egg
 SandileEgg --- Shiny Sandile Egg
 ShroomishEgg --- Shiny Sahroomish Egg
@@ -130,18 +137,9 @@ BarboachEgg --- Shiny Barboach Egg
 HatennaEgg --- Shiny Hatenna Egg
 FinneonEgg --- Shiny Finneon Egg
 AlomomEgg --- SHiny Alomomola Egg
-HeracrossEgg --- Shiny Heracross Egg
-ScorbunnyEggM --- Shiny Male Scorbunny Egg
-ScorbunnyEggF --- Shiny Female Scorbunny Egg
-GibleEggF --- Shiny Female Gible Egg
+HeracrossEgg --- Shiny Heracross Egg\
 SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
 PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
-KlawfEggF --- Shiny Male Klawf Egg
-NacliEggM --- Shiny Male Nacli Egg
-CurTatsEggF --- Shiny Female Curly Tatsaguri Egg
-DroTatsEggF --- Shiny Female Droopy Tatsaguri Egg
-StrTatsEggF --- Shiny Female Stretchy Tatsaguri Egg
-HoundourEggM --- Shiny Male Houndour Egg
 
 
 _**EEVEE EGGS**_
