@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
 Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
 Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
 Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
@@ -156,6 +157,7 @@ Raid-Greninja --- Greninja (Shiny-Locked)
 Raid-Pikachu --- Pikachu Surf Raid Event (Shiny-Locked)
 Raid-Decidueye -- Decidueye Raid Event (Shiny-Locked)
 Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
+Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
