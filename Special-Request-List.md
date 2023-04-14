@@ -93,7 +93,8 @@ Egg (Tatsaguri-Droopy-F) --- Shiny Female Droopy Tatsaguri Egg
 Egg (Tatsaguri-Stretchy-F) --- Shiny Female Stretchy Tatsaguri Egg
 Egg (Nacli-M) --- Shiny Male Nacli Egg
 Egg (Houndour-M) --- Shiny Male Houndour Egg
-Egg (Klawf-F)--- Shiny Male Klawf Egg
+Egg (Klawf-F) --- Shiny Male Klawf Egg
+Egg (Gible-F) --- Shiny Female Gible Egg
 RaltsEgg --- Shiny Ralts Egg
 AxewEgg --- Shiny Axew Egg
 TinkatinkEgg --- Shiny Tinkatink Egg
