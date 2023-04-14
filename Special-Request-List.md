@@ -95,6 +95,8 @@ Egg (Nacli-M) --- Shiny Male Nacli Egg
 Egg (Houndour-M) --- Shiny Male Houndour Egg
 Egg (Klawf-F) --- Shiny Male Klawf Egg
 Egg (Gible-F) --- Shiny Female Gible Egg
+Egg (Fomantis-F) --- Shiny Female Fomantis Egg
+Egg (Fomantis-M) --- Shiny Male Fomantis Egg
 RaltsEgg --- Shiny Ralts Egg
 AxewEgg --- Shiny Axew Egg
 TinkatinkEgg --- Shiny Tinkatink Egg
