@@ -1,7 +1,12 @@
 File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
-```
+Egg (Klefki-M) --- Shiny Male Klefki Egg
+Egg (Klefki-F) --- Shiny Female Klefki Egg
+Egg (Oricorio-Baile) --- Shiny Egg Oricorio-Baile Egg
+Egg (Oricorio-Pau) --- Shiny Egg Oricorio-Pau Egg
+Egg (Oricorio-PomPom) --- Shiny Egg Oricorio-PomPom Egg
+Egg (Oricorio-Sensu) --- Shiny Egg Oricorio-Sensu Egg
 Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
 Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
 Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
@@ -42,6 +47,12 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+Egg (Klefki-M) --- Shiny Male Klefki Egg
+Egg (Klefki-F) --- Shiny Female Klefki Egg
+Egg (Oricorio-Baile) --- Shiny Egg Oricorio-Baile Egg
+Egg (Oricorio-Pau) --- Shiny Egg Oricorio-Pau Egg
+Egg (Oricorio-PomPom) --- Shiny Egg Oricorio-PomPom Egg
+Egg (Oricorio-Sensu) --- Shiny Egg Oricorio-Sensu Egg
 Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
 Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
 Egg (Oshawott-M) --- Shiny Male Oshawott Egg
@@ -97,50 +108,54 @@ Egg (Klawf-F) --- Shiny Male Klawf Egg
 Egg (Gible-F) --- Shiny Female Gible Egg
 Egg (Fomantis-F) --- Shiny Female Fomantis Egg
 Egg (Fomantis-M) --- Shiny Male Fomantis Egg
-RaltsEgg --- Shiny Ralts Egg
-AxewEgg --- Shiny Axew Egg
-TinkatinkEgg --- Shiny Tinkatink Egg
-TandEgg --- Shiny Tandemaus Egg
-PawmiEgg --- Shiny Pawmi Egg
-RioluEgg --- Shiny Riolu Egg
-ZoruaEgg --- Shiny Zorua Egg
-MankeyEgg --- Shiny Mankey Egg
-ApplinEgg --- Shiny Applin Egg
-BounsEgg --- Shiny Bounsweet Egg
-CetoddleEgg --- Shiny Cetoddle Egg
-DeinoEgg --- Shiny Deino Egg
-DrifloonEgg --- Shiny Drifloon Egg
-FlittleEgg --- Shiny Flittle Egg
-CapsakidEgg --- Shiny Capsakid Egg
-CyclizarEgg --- Shiny Cyclizar Egg
-DreepyEgg --- Shiny Dreepy Egg
-FinizenEgg --- Shiny Finizen Egg
-LechonkEgg --- Shiny Lechonkegg
-MaschiffEgg --- Shiny Maschiff egg
-SnomEgg --- Shiny Snom Egg
-TadbulbEgg --- Shiny Tadbulb Egg
-SandygastEgg --- Shiny Sandygast Egg
-SmolivEgg --- Shiny Smoliv Egg
-LuvdiscEgg --- Shiny Luvdisc Egg
-LarvestaEgg --- Shiny Larvesta Egg
-RotomEgg --- Shiny Rotom Egg
-ShinxEgg --- Shiny Shinx Egg
-MareepEgg --- Shiny Mareep Egg
-HappinyEgg --- Shiny Happeny Egg
-PetililEgg --- Shiny Petilil Egg
-PichuEgg --- Shiny Pichu Egg
-TynamoEgg --- Shiny Tynamo Egg
-ScytherEgg --- Shiny Scyther Egg
-SandileEgg --- Shiny Sandile Egg
-ShroomishEgg --- Shiny Sahroomish Egg
-SlowpokeEgg --- Shiny Slowpoke Egg
-MagikarpEgg --- Shiny Magikarp Egg
-BruxishEgg --- Shiny Bruxish Egg
-BarboachEgg --- Shiny Barboach Egg
-HatennaEgg --- Shiny Hatenna Egg
-FinneonEgg --- Shiny Finneon Egg
-AlomomEgg --- SHiny Alomomola Egg
-HeracrossEgg --- Shiny Heracross Egg\
+Egg (Ralts-F) --- Shiny Female Ralts Egg
+Egg (Ralts-M) --- Shiny Male Ralts Egg
+Egg (Riolu-F) --- Shiny Female Riolu Egg
+Egg (Riolu-M) --- Shiny Male Riolu Egg
+Egg (Axew) --- Shiny Axew Egg
+Egg (Tinkatink) --- Shiny Tinkatink Egg
+Egg (Tandemaus) --- Shiny Tandemaus Egg
+Egg (Pawmi) --- Shiny Pawmi Egg
+Egg (Zorua) --- Shiny Zorua Egg
+Egg (Mankey) --- Shiny Mankey Egg
+Egg (Applin) --- Shiny Applin Egg
+Egg (Bounsweet) --- Shiny Bounsweet Egg
+Egg (Cetoddle) --- Shiny Cetoddle Egg
+Egg (Deino) --- Shiny Deino Egg
+Egg (Drifloon) --- Shiny Drifloon Egg
+Egg (Flittle) --- Shiny Flittle Egg
+Egg (Capsakid) --- Shiny Capsakid Egg
+Egg (Cyclizar) --- Shiny Cyclizar Egg
+Egg (Dreepy) --- Shiny Dreepy Egg
+Egg (Finizen) --- Shiny Finizen Egg
+Egg (Lechonk) --- Shiny Lechonkegg
+Egg (Maschiff) --- Shiny Maschiff egg
+Egg (Snom) --- Shiny Snom Egg
+Egg (Tadbulb) --- Shiny Tadbulb Egg
+Egg (Sandygast) --- Shiny Sandygast Egg
+Egg (Smoliv) --- Shiny Smoliv Egg
+Egg (Luvdisc) --- Shiny Luvdisc Egg
+Egg (Larvesta) --- Shiny Larvesta Egg
+Egg (Rotom) --- Shiny Rotom Egg
+Egg (Mareep) --- Shiny Mareep Egg
+Egg (Happiny)Egg --- Shiny Happeny Egg
+Egg (Tynamo) --- Shiny Tynamo Egg
+Egg (Scyther) --- Shiny Scyther Egg
+Egg (Sandile) --- Shiny Sandile Egg
+Egg (Shroomish) --- Shiny Sahroomish Egg
+Egg (Slowpoke) --- Shiny Slowpoke Egg
+Egg (Magikarp) --- Shiny Magikarp Egg
+Egg (Bruxish) --- Shiny Bruxish Egg
+Egg (Barboach) --- Shiny Barboach Egg
+Egg (Hatenna) --- Shiny Hatenna Egg
+Egg (Finneon) --- Shiny Finneon Egg
+Egg (Alomomola) --- Shiny Alomomola Egg
+Egg (Heracross) --- Shiny Heracross Egg
+Egg (Petilil) --- Shiny Petilil Egg
+Egg (Pichu-F) --- Shiny Female Pichu Egg
+Egg (Pichu-M) --- Shiny Male Pichu Egg
+Egg (Shinx-F) --- Shiny Female Shinx Egg
+Egg (Shinx-M) --- Shiny Male Shinx Egg
 SneasEggFDB --- Shiny Female Sneasel Egg (Dream Ball)
 PachiEggFLB --- Shiny Female Pachirisu Egg (Love Ball)
 
