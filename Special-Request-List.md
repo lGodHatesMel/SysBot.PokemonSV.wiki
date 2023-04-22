@@ -1,6 +1,7 @@
 File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
+```
 Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
 Gift (Pikachu-xxxs) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
 Egg (Klefki-M) --- Shiny Male Klefki Egg
