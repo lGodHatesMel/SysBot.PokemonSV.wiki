@@ -194,7 +194,10 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 ```
 
 ## **TO BE ADDED LATER:**
-
+```
+Egg (Sobble-M) --- Shiny Male Sobble Egg
+Egg (Sobble-F) --- Shiny Female Sobble Egg
+```
 
 ## **CURRENTLY NOT WORKING: **
 ```
