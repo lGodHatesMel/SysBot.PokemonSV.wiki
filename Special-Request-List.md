@@ -2,6 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Egg (Sobble-M) --- Shiny Male Sobble Egg
+Egg (Sobble-F) --- Shiny Female Sobble Egg
 Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
 Gift (Pikachu-xxxs) --- Pikachu-XXXS Japan Pokémon Center - 25th Anniversary Distribution
 Egg (Klefki-M) --- Shiny Male Klefki Egg
@@ -50,6 +52,8 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+Egg (Sobble-M) --- Shiny Male Sobble Egg
+Egg (Sobble-F) --- Shiny Female Sobble Egg
 Egg (Klefki-M) --- Shiny Male Klefki Egg
 Egg (Klefki-F) --- Shiny Female Klefki Egg
 Egg (Oricorio-Baile) --- Shiny Egg Oricorio-Baile Egg
@@ -195,8 +199,6 @@ Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 
 ## **TO BE ADDED LATER:**
 ```
-Egg (Sobble-M) --- Shiny Male Sobble Egg (Will be added April 28)
-Egg (Sobble-F) --- Shiny Female Sobble Egg (Will be added April 28)
 ```
 
 ## **CURRENTLY NOT WORKING: **
