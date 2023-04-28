@@ -2,7 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-Raid-Inteleon --- --- Inteleon Raid Event (Shiny-Locked)
+Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
+Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
 Egg (Sobble-M) --- Shiny Male Sobble Egg
 Egg (Sobble-F) --- Shiny Female Sobble Egg
 Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
@@ -197,6 +198,7 @@ IndeedeeM --- Shiny Male Indeedee
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
 Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
+Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
 ```
 
 ## **TO BE ADDED LATER:**
