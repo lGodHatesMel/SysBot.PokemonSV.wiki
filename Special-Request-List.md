@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raid-Inteleon --- --- Inteleon Raid Event (Shiny-Locked)
 Egg (Sobble-M) --- Shiny Male Sobble Egg
 Egg (Sobble-F) --- Shiny Female Sobble Egg
 Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
@@ -181,6 +182,7 @@ Raid-Pikachu --- Pikachu Surf Raid Event (Shiny-Locked)
 Raid-Decidueye -- Decidueye Raid Event (Shiny-Locked)
 Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
 Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
+Raid-Inteleon --- --- Inteleon Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
