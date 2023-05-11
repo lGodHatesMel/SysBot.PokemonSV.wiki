@@ -2,7 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
-Egg (Chespin-F) --- Shiby Female Chespin Egg
+Egg (Chespin-F) --- Shiny Female Chespin Egg
 Egg (Chespin-M) --- Shiny Male Chespin Egg
 Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
 Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
@@ -77,7 +77,7 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
-Egg (Chespin-F) --- Shiby Female Chespin Egg
+Egg (Chespin-F) --- Shiny Female Chespin Egg
 Egg (Chespin-M) --- Shiny Male Chespin Egg
 Egg (Sobble-M) --- Shiny Male Sobble Egg
 Egg (Sobble-F) --- Shiny Female Sobble Egg
