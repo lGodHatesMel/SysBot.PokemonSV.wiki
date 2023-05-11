@@ -2,6 +2,29 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Egg (Chespin-F) --- Shiby Female Chespin Egg
+Egg (Chespin-M) --- Shiny Male Chespin Egg
+Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
+Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
+Egg (Sobble-M) --- Shiny Male Sobble Egg
+Egg (Sobble-F) --- Shiny Female Sobble Egg
+Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
+Gift (Pikachu-xxxs) --- Pikachu-XXXS Japan Pokémon Center - 25th Anniversary Distribution
+Egg (Klefki-M) --- Shiny Male Klefki Egg
+Egg (Klefki-F) --- Shiny Female Klefki Egg
+Egg (Oricorio-Baile) --- Shiny Egg Oricorio-Baile Egg
+Egg (Oricorio-Pau) --- Shiny Egg Oricorio-Pau Egg
+Egg (Oricorio-PomPom) --- Shiny Egg Oricorio-PomPom Egg
+Egg (Oricorio-Sensu) --- Shiny Egg Oricorio-Sensu Egg
+Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
+Egg (Cyndaquil-F) --- Shiny Female Cyndaquil Egg
+Egg (Cyndaquil-M) --- Shiny Male Cyndaquil Egg
+Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
+Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
+Gift (Zoroark-Hisui) --- DlC Purchase Hisui Zoroark (Shiny-Locked)
+Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
+Egg (Oshawott-M) --- Shiny Male Oshawott Egg
+Egg (Oshawott-F) --- Shiny Female Oshawott Egg
 Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
 Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
 Egg (Sobble-M) --- Shiny Male Sobble Egg
@@ -54,6 +77,8 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+Egg (Chespin-F) --- Shiby Female Chespin Egg
+Egg (Chespin-M) --- Shiny Male Chespin Egg
 Egg (Sobble-M) --- Shiny Male Sobble Egg
 Egg (Sobble-F) --- Shiny Female Sobble Egg
 Egg (Klefki-M) --- Shiny Male Klefki Egg
