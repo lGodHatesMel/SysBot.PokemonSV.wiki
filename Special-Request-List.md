@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raid-Chesnaught --- Chesnaught Raid Event (Shiny-Locked)
 Egg (Chespin-F) --- Shiny Female Chespin Egg
 Egg (Chespin-M) --- Shiny Male Chespin Egg
 Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
@@ -172,6 +173,7 @@ Raid-Decidueye -- Decidueye Raid Event (Shiny-Locked)
 Raid-Samurott --- Samurott Raid Event (Shiny-Locked)
 Raid-Typhlosion --- Typhlosion Raid Event (Shiny-Locked)
 Raid-Inteleon --- --- Inteleon Raid Event (Shiny-Locked)
+Raid-Chesnaught --- Chesnaught Raid Event (Shiny-Locked)
 ```
 
 ### **Random Pokémon:**
