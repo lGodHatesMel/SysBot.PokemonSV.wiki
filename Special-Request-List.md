@@ -4,8 +4,8 @@ File Name  --- What the Pokémon is
 ```
 Egg (Fennekin-F) --- Shiny Female Fennekin Egg
 Egg (Fennekin-M) --- Shiny Male Fennekin Egg
-Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growithe Egg
-Egg (Growlithe-Hisui-M) --- Shiny Male Hisui Growithe Egg
+Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growlithe Egg
+Egg (Growlithe-Hisui-M) --- Shiny Male Hisui Growlithe Egg
 Egg (Voltorb-Hisui) --- Shiny Hisui Voltorb Egg
 Raid-Chesnaught --- Chesnaught Raid Event (Shiny-Locked)
 Egg (Chespin-F) --- Shiny Female Chespin Egg
@@ -48,8 +48,8 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 ```
 Egg (Fennekin-F) --- Shiny Female Fennekin Egg
 Egg (Fennekin-M) --- Shiny Male Fennekin Egg
-Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growithe Egg
-Egg (Growlithe-Hisui-M) --- Shiny Male Hisui Growithe Egg
+Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growlithe Egg
+Egg (Growlithe-Hisui-M) --- Shiny Male Hisui Growlithe Egg
 Egg (Voltorb-Hisui) --- Shiny Hisui Voltorb Egg
 Egg (Chespin-F) --- Shiny Female Chespin Egg
 Egg (Chespin-M) --- Shiny Male Chespin Egg
