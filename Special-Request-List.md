@@ -2,6 +2,20 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
+Palkia-Origin --- Origin Palkia from Pokemon Legends: Arceus
+Gift (Eternatus) --- Shiny Eternatus (From SWSH)
+Gift (Zacian) --- Lancer shiny Zacian (From SWSH)
+Gift (Zamazenta) --- Arthur shiny Zamazenta (From SWSH)
+Gift (Articuno-Galar) --- Crown shiny Articuno-Galar (From SWSH)
+Gift (Zapdos-Galar) --- Wild shiny Zapdos-Galar (From SWSH)
+Gift (Moltres-Galar) --- Armor shiny Moltres-Galar (From SWSH)
+Egg (Grookey-M) --- Shiny Male Grookey Egg 
+Egg (Grookey-F) --- Shiny Female Grokkey Egg
+Egg (Slowpoke-Galar-M)--- Shiny Male Galar Slowpoke Egg
+Egg (Slowpoke-Galar-F) --- Shiny Galar Slowpoke Egg
+Egg (Grimer-Alola-M) --- Shiny Male Alola Grimer Egg
+Egg (Grimer-Alola-F)  --- Shiny Female Alola Grimer Egg
 Egg (Fennekin-F) --- Shiny Female Fennekin Egg
 Egg (Fennekin-M) --- Shiny Male Fennekin Egg
 Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growlithe Egg
@@ -46,6 +60,12 @@ JapDittoNoAS --- 0 Atk & 0 Speed Shiny Japanese Breeding Ditto
 
 ### **Eggs:**
 ```
+Egg (Grookey-M) --- Shiny Male Grookey Egg 
+Egg (Grookey-F) --- Shiny Female Grokkey Egg
+Egg (Slowpoke-Galar-M)--- Shiny Male Galar Slowpoke Egg
+Egg (Slowpoke-Galar-F) --- Shiny Galar Slowpoke Egg
+Egg (Grimer-Alola-M) --- Shiny Male Alola Grimer Egg
+Egg (Grimer-Alola-F)  --- Shiny Female Alola Grimer Egg
 Egg (Fennekin-F) --- Shiny Female Fennekin Egg
 Egg (Fennekin-M) --- Shiny Male Fennekin Egg
 Egg (Growlithe-Hisui-F) --- Shiny Female Hisui Growlithe Egg
@@ -199,6 +219,18 @@ SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
 Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
 Copperajah-Inteleon-Raid --- Copperajah ( Made foor Inteleon Raid) (Use sandstorm then Heavy slam until raid won)
+```
+
+## **Home Transfered:**
+```
+Gift (Eternatus) --- Shiny Eternatus (From SWSH)
+Gift (Zacian) --- Lancer shiny Zacian (From SWSH)
+Gift (Zamazenta) --- Arthur shiny Zamazenta (From SWSH)
+Gift (Articuno-Galar) --- Crown shiny Articuno-Galar (From SWSH)
+Gift (Zapdos-Galar) --- Wild shiny Zapdos-Galar (From SWSH)
+Gift (Moltres-Galar) --- Armor shiny Moltres-Galar (From SWSH)
+Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
+Palkia-Origin --- Origin Palkia from Pokemon Legends: Arceus
 ```
 
 ## **TO BE ADDED LATER:**
