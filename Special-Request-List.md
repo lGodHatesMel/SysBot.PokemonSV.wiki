@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Vivillon-Pokeball --- SUM2014 Pokemon Centre Distribution from Alpha Sapphire
 Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
 Palkia-Origin --- Origin Palkia from Pokemon Legends: Arceus
 Gift (Eternatus) --- Shiny Eternatus (From SWSH)
