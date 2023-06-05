@@ -25,9 +25,6 @@ Egg (Voltorb-Hisui) --- Shiny Hisui Voltorb Egg
 Raid-Chesnaught --- Chesnaught Raid Event (Shiny-Locked)
 Egg (Chespin-F) --- Shiny Female Chespin Egg
 Egg (Chespin-M) --- Shiny Male Chespin Egg
-Raid-Inteleon --- Inteleon Raid Event (Shiny-Locked)
-Egg (Sobble-M) --- Shiny Male Sobble Egg
-Egg (Sobble-F) --- Shiny Female Sobble Egg
 Gift (Pikachu-xxxl) --- Pikachu-XXXL Japan Pokémon Center - 25th Anniversary Distribution
 Gift (Pikachu-xxxs) --- Pikachu-XXXS Japan Pokémon Center - 25th Anniversary Distribution
 ```
