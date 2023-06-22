@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raid (Gimmighoul-Chest) --- Shiny Gimmighoul-Chest for raid
 Vivillon-Pokeball --- SUM2014 Pokemon Centre Distribution from Alpha Sapphire
 Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
 Palkia-Origin --- Origin Palkia from Pokemon Legends: Arceus
@@ -193,6 +194,7 @@ TimEeveeEgg --- Shiny Timid Eevee Egg
 
 ### **7 Star Raid Event Pokémon:**
 ```
+Raid (Gimmighoul-Chest) --- Shiny Gimmighoul-Chest for raid
 Raid-Charizard --- Charizard (Shiny-Locked)
 Raid-Cinderace --- Cinderace (Shiny-Locked)
 Raid-Greninja --- Greninja (Shiny-Locked)
