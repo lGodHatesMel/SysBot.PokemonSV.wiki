@@ -2,6 +2,7 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Gift (Paul-Arcanine) --- Paul's Shiny Arcanine
 Raid-Gimmighoul-Chest --- Shiny Gimmighoul-Chest from raid
 Vivillon-Pokeball --- SUM2014 Pokemon Centre Distribution from Alpha Sapphire
 Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
