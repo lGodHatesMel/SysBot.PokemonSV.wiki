@@ -207,6 +207,17 @@ Raid-Inteleon --- --- Inteleon Raid Event (Shiny-Locked)
 Raid-Chesnaught --- Chesnaught Raid Event (Shiny-Locked)
 ```
 
+### **Pikachu Hats:**
+```
+Hat (Pikachu-Alola)
+Hat (Pikachu-Hoenn)
+Hat (Pikachu-Kalos)
+Hat (Pikachu-Original)
+Hat (Pikachu-Partner)
+Hat (Pikachu-Shinnoh)
+Hat (Pikachu-unova)
+```
+
 ### **Random Pokémon:**
 ```
 AntiSinistea --- Shiny Antique Sinistea
