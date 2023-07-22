@@ -89,19 +89,17 @@
 
 <hr>
 
-### HAT PIKACHU'S
+### **Pikachu Hats:**
+```
+Hat (Pikachu-Alola)
+Hat (Pikachu-Hoenn)
+Hat (Pikachu-Kalos)
+Hat (Pikachu-Original)
+Hat (Pikachu-Partner)
+Hat (Pikachu-Shinnoh)
+Hat (Pikachu-unova)
+```
 
-`POKEMON ~~~ NICKNAMES`
-
-- Pikachu-Orginal: `pikachuorgin`
-- Pikachu-Hoenn: `pikachuhoenn`
-- Pikachu-Sinnoh: `pikachusinn`
-- Pikachu-Unova: `pikachuunova`
-- Pikachu-Kalos: `pikachukalos`
-- Pikachu-Aloha: `pikachualoha`
-- Pikachu-Partner: `pikachupart`
-- Pikachu-World: `pikachuworld`
-- Pokémon Film Fest (25th anniversary celebration) World Cap Pikachu: `ffwcpikachu`
 
 <hr>
 
