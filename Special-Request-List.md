@@ -2,8 +2,10 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raid-Rillaboom --- Rillaboom Raid Event (Shiny-Locked)
+Gift (Nontaro-Grimmsnarl) --- Nontaro's Shiny Grimmsnarl
 Gift (Paul-Arcanine) --- Paul's Shiny Arcanine
-Raid-Gimmighoul-Chest --- Shiny Gimmighoul-Chest from raid
+Raid-Gimmighoul-Chest --- Shiny Gimmighoul-Chest Raid Event
 Vivillon-Pokeball --- SUM2014 Pokemon Centre Distribution from Alpha Sapphire
 Dialga-Origin --- Origin Dialga from Pokemon Legends: Arceus
 Palkia-Origin --- Origin Palkia from Pokemon Legends: Arceus
@@ -33,6 +35,8 @@ Gift (Pikachu-xxxs) --- Pikachu-XXXS Japan Pokémon Center - 25th Anniversary Di
 
 ### **Pokémon Events/Distributions:**
 ```
+Gift (Nontaro-Grimmsnarl) --- Nontaro's Shiny Grimmsnarl
+Gift (Paul-Arcanine) --- Paul's Shiny Arcanine
 Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
 Gift (Lechonk) --- Pokemon Event Lechonk (Cherish Ball)
 1stChampSV --- 1st Champ Jiseok Garganacl
@@ -193,9 +197,10 @@ AdaEeveeEgg --- Shiny Adamant Eevee Egg
 TimEeveeEgg --- Shiny Timid Eevee Egg
 ```
 
-### **7 Star Raid Event Pokémon:**
+### **Raid Event Pokémon:**
 ```
-Raid-Gimmighoul-Chest --- Shiny Gimmighoul-Chest from raid
+Raid-Rillaboom --- Rillaboom Raid Event (Shiny-Locked)
+Raid-Gimmighoul-Chest --- Shiny Gimmighoul-Chest Raid Event 
 Raid-Charizard --- Charizard (Shiny-Locked)
 Raid-Cinderace --- Cinderace (Shiny-Locked)
 Raid-Greninja --- Greninja (Shiny-Locked)
