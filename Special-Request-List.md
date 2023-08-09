@@ -2,6 +2,8 @@ File Name  --- What the Pokémon is
 
 ### **Newly Added Pokémon:**
 ```
+Raider Mew --- My Very Own Mew Distribution (Good for Mewtwo raid)
+Worlds23 Tatsugiri --- Worlds23 Tatsugiri (Strechy)
 Raid-Rillaboom --- Rillaboom Raid Event (Shiny-Locked)
 Gift (Nontaro-Grimmsnarl) --- Nontaro's Shiny Grimmsnarl
 Gift (Paul-Arcanine) --- Paul's Shiny Arcanine
@@ -35,6 +37,7 @@ Gift (Pikachu-xxxs) --- Pikachu-XXXS Japan Pokémon Center - 25th Anniversary Di
 
 ### **Pokémon Events/Distributions:**
 ```
+Worlds23 Tatsugiri --- Worlds23 Tatsugiri (Strechy)
 Gift (Nontaro-Grimmsnarl) --- Nontaro's Shiny Grimmsnarl
 Gift (Paul-Arcanine) --- Paul's Shiny Arcanine
 Gift (PreOrder Pikachu) --- Pre-Order Flying Pikachu
@@ -232,6 +235,7 @@ IndeedeeM --- Shiny Male Indeedee
 
 ### **Pokemon For Raid Battles:**
 ```
+Raider Mew --- My Very Own Mew Distribution (Good for Mewtwo raid)
 SoloSlowbro --- Shiny Slowbro (Made for the Cinderace Raid Event)
 GrenSlowbro --- Shiny Slowbro (Made for Greninja Raid Event)
 Decidueye-Raid-Miraidon --- Miraidon (Made for Decidueye Raid)
