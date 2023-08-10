@@ -134,9 +134,9 @@ Egg (Tauros-Blaze) --- Shiny Paldea Fire Tauros Egg
 Egg (Tauros-Water) --- Shiny Paldea Water Tauros Egg
 Egg (Combee-M) --- Shiny Male Combee Egg 
 Egg (Combee-F) --- Shiny Female Combee Egg
-Egg (Tatsaguri-Curly-F) --- Shiny Female Curly Tatsaguri Egg 
-Egg (Tatsaguri-Droopy-F) --- Shiny Female Droopy Tatsaguri Egg 
-Egg (Tatsaguri-Stretchy-F) --- Shiny Female Stretchy Tatsaguri Egg
+Egg (Tatsugiri-Curly-F) --- Shiny Female Curly Tatsugiri Egg 
+Egg (Tatsugiri-Droopy-F) --- Shiny Female Droopy Tatsugiri Egg 
+Egg (Tatsugiri-Stretchy-F) --- Shiny Female Stretchy Tatsugiri Egg
 Egg (Nacli-M) --- Shiny Male Nacli Egg
 Egg (Houndour-M) --- Shiny Male Houndour Egg
 Egg (Klawf-F) --- Shiny Male Klawf Egg
